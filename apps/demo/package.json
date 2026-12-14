@@ -6,8 +6,8 @@
   "license": "Apache-2.0",
   "type": "module",
   "scripts": {
-    "start": "tsx src/main.ts",
-    "start:budget-capped": "tsx src/scenarios/budget-capped-main.ts",
+    "start": "node init && tsx src/main.ts",
+    "start:budget-capped": "node init && tsx src/scenarios/budget-capped-main.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },

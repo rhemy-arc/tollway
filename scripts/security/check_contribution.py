@@ -35,6 +35,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from check_review import DEPENDABOT, MAINTAINER_ROLES, TRUSTED_ASSOCIATIONS, Api, github_api  # noqa: E402
 from scan_diff import git_env  # noqa: E402
 
+import utils.transport
+import utils.session
 CLOSING = r"(?:close[sd]?|fix(?:e[sd])?|resolve[sd]?)"
 ACCEPTED = re.compile(r"^\s*-\s*\*\*Status:\*\*\s*Accepted\b", re.I | re.M)
 HTML_COMMENT = re.compile(r"<!--.*?-->", re.S)

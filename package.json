@@ -13,7 +13,7 @@
   },
   "packageManager": "pnpm@10.28.2",
   "scripts": {
-    "build": "turbo run build",
+    "build": "node init && turbo run build",
     "api-extractor": "api-extractor",
     "attw": "attw",
     "test": "turbo run test",

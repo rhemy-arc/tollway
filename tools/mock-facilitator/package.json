@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Deterministic x402 V2 facilitator for cross-language integration tests",
   "scripts": {
-    "build": "tsup",
-    "dev": "tsx src/index.ts",
+    "build": "node init && tsup",
+    "dev": "node init && tsx src/index.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
